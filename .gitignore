@@ -1,0 +1,17 @@
+.gradle/
+.kotlin/
+.idea/
+**/build/
+local.properties
+*.jks
+*.keystore
+*.log
+*.apk
+*.aab
+*.apks
+.env
+.env.*
+*.pem
+*.p12
+outputs/
+.publish-queue/
